@@ -1,0 +1,23 @@
+
+//////////////// FIRST CLASS NOTES AND PRACTICE ////////////////
+
+*** data is plural
+*** Data is a collection
+***Entity --> that has some attributes and values, like { name: "Sakib hasan" }
+    here name is an attribute and "sakib hasan" is called value.
+    { Entity can be define by a class }
+
+***there are 2 types of data structure :
+
+    1. primitives -- int, float, double,
+    2. Non-primitives -- array, object, string
+    No-primitives are 2 type:
+        1.Linear.
+        2. Non-Linear
+
+*** Array subscript -- A[2]
+***
+***
+***
+***
+***
